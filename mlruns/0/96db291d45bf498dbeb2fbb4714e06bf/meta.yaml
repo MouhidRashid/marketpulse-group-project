@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/mouhi/Desktop/marketpulse-ai/mlruns/0/96db291d45bf498dbeb2fbb4714e06bf/artifacts
+end_time: 1778440417326
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 96db291d45bf498dbeb2fbb4714e06bf
+run_name: LSTM_Model
+run_uuid: 96db291d45bf498dbeb2fbb4714e06bf
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778440415425
+status: 3
+tags: []
+user_id: mouhi

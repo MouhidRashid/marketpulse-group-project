@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.data/
+data/
+*.csv
+*.zip
+*.h5
+*.log
+.git/
+.dvc/
+mlruns/
+.env
+.ipynb_checkpoints/

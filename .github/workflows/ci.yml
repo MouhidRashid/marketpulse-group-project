@@ -1,0 +1,28 @@
+name: MarketPulse AI CI/CD Pipeline
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Python 3.11
+      uses: actions/setup-python@v3
+      with:
+        python-version: "3.11"
+        
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install fastapi pytest requests uvicorn
+        
+    - name: Verify Docker Compose Configuration
+      run: |
+        docker compose config
+        echo "✅ Docker Compose file is valid and ready for deployment."
